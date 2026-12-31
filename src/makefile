@@ -1,5 +1,5 @@
-bank: main.o create_account.o search_account.o update_account.o delete_account.o view_account.o view_all.o deposit.o withdraw.o transaction.o file_handling.o
-	cc main.o create_account.o search_account.o update_account.o delete_account.o view_account.o view_all.o deposit.o withdraw.o transaction.o file_handling.o -o bank
+outfile: main.o create_account.o search_account.o update_account.o delete_account.o view_account.o view_all.o deposit.o withdraw.o transaction.o file_handling.o
+	cc main.o create_account.o search_account.o update_account.o delete_account.o view_account.o view_all.o deposit.o withdraw.o transaction.o file_handling.o -o outfile
 
 main.o: main.c
 	cc -c main.c
